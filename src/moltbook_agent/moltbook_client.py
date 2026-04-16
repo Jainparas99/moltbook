@@ -5,8 +5,6 @@ from dataclasses import dataclass
 from typing import Any, Dict, Optional
 
 import requests
-
-
 @dataclass
 class MoltbookClient:
     base_url: str
